@@ -1,0 +1,14 @@
+{
+ "g0_passed": true,
+ "g0": {
+  "geometry_identity": true,
+  "n_rows": 900,
+  "seeds_ok": true,
+  "cal_seeds_ok": true,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "max_rel_deviation": 0.0
+ },
+ "runtime_s": 801.9,
+ "note": "Closure mode: reference geometry set through apply(REFERENCE); seeds 150-199 with calibration seeds 200-249; published v3.7 quantities only. No VELO-geometry quantity was computed and no seed 250-349 was touched."
+}

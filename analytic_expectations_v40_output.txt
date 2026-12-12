@@ -1,0 +1,4 @@
+R: z [200.0, 2500.0], bands gen/tag 9/17, flat in-band signal 4.09%, P(conv)/photon 4.302% (~64527 of 1.5M), signal in fiducial 15.551% (~46653 of 300k)
+V: z [10.0, 180.0], bands gen/tag 13/13, flat in-band signal 12.38%, P(conv)/photon 1.359% (~20380 of 1.5M), signal in fiducial 1.321% (~3963 of 300k)
+V idealised stage 1 at 3%: module-band signal 9.18%, removed share 32.7%, f_fit ~ 0.72
+V foil share of conversions 15.0%

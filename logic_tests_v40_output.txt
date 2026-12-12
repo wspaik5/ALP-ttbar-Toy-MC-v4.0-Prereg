@@ -1,0 +1,105 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+PASS  VELO: 13 bands
+PASS  VELO: modules at 25..162.5 mm step 12.5
+PASS  VELO: module window 18.5-174.5 mm (175 excluded)
+PASS  VELO: module X0 = 0.961%
+PASS  VELO: module band X0 = 0.480%
+PASS  VELO: foil path X0 = 1.057%
+PASS  VELO: foil entry x 1/tanh = path
+PASS  VELO: foil band 12.69-18.13 mm
+PASS  VELO: all bands inside fiducial range
+PASS  VELO: bands do not overlap
+PASS  VELO: generator bands == tag bands
+PASS  REF: recorded from unchanged modules (9 generator, 17 tag bands)
+PASS  apply(REF) is the identity (state == snapshot)
+PASS  apply(VELO): state == expected
+PASS  apply(VELO): endcap_sim Z range 10-180
+PASS  apply(VELO): endcap_sim DISK_X0 = X0 * 0.25
+PASS  apply(VELO): p_conv default bound to VELO bands
+PASS  apply(VELO): p_conv normalised over the bands
+PASS  apply(VELO): flat signal prior 1/170
+PASS  apply(VELO): in_band uses VELO bands
+PASS  apply(VELO): v32 D_BAND = 4.79 mm (foil-module gap / 2)
+PASS  apply(REF) after VELO restores snapshot exactly
+PASS  restored: p_conv default is the 17-band list
+PASS  state check detects a geometry different from VELO
+PASS  all twelve confirmed on a consistent table
+PASS  verdict SUPPORTED
+PASS  C1 boundary: rho_V,ho(0.97) = 1.01 refuted (strict <)
+PASS  C1 just below 1.01 confirmed
+PASS  C2 boundary: eps1 = 0.965 confirmed (>=)
+PASS  C2 just below refuted
+PASS  C3 equal f_fit refuted (strict >)
+PASS  C3 smaller f_fit refuted
+PASS  C4 boundary 1.005 refuted
+PASS  S1 uses geometry R
+PASS  S2 boundary 0.30 refuted
+PASS  S3 boundary 0.5 refuted (strict >)
+PASS  S4 equal refuted
+PASS  S5 |drho| = 0.002 refuted
+PASS  S5 negative inside limit confirmed
+PASS  S6 equal R_UL refuted
+PASS  D1 uses x = 400
+PASS  D2 deviation 0.005 refuted
+PASS  D2 deviation 0.0049 confirmed
+PASS  NaN value -> NOT EVALUABLE
+PASS  missing key -> NOT EVALUABLE
+PASS  gates failed -> NOT EVALUATED
+PASS  ceiling failed -> NOT EVALUABLE
+PASS  C1 and C4 refuted -> NOT SUPPORTED
+PASS  C1 refuted only -> PARTIAL
+PASS  C2 and C3 refuted -> PARTIAL
+PASS  all core refuted -> NOT SUPPORTED
+PASS  secondary refuted does not change SUPPORTED
+PASS  core NOT EVALUABLE -> INDETERMINATE
+PASS  G0 fail -> NOT EVALUATED (code failure)
+PASS  G1 fail -> NOT EVALUATED (code failure)
+PASS  G2 fail -> INDETERMINATE (ceiling)
+PASS  G0: published row reproduces itself
+PASS  G0: relative 2e-9 deviation fails
+PASS  G0: relative 5e-10 deviation passes
+PASS  G0: stage-1 threshold shifted by one ulp fails
+PASS  G0: held-out threshold shifted by 5e-10 fails (exact)
+PASS  G0: NaN in a computed value fails
+PASS  G0: missing computed value fails
+PASS  G0: different tag threshold fails
+PASS  G0: calibration flag mismatch fails
+PASS  G0: NaN in the published reference fails
+PASS  G0: row with no published counterpart fails
+PASS  G0 compares every published v3.7 budget checked
+PASS  G0 does not compare quantities v3.7 never published (held-out 0.98)
+PASS  g0_check: incomplete seed list fails
+PASS  g0_check: worker without state flag fails identity
+PASS  g0_check: worker of geometry V fails identity
+PASS  g0_check: identity failure alone fails
+PASS  G1 passes on consistent synthetic rows
+PASS  G1 fails when the geometry state is not exact
+PASS  G1 fails when one worker did not hold the intended geometry
+PASS  G1 fails when a V result was produced under geometry R
+PASS  G1 fails when a worker state flag is missing
+PASS  G1 fails when in-sample eps1 < eps*
+PASS  G1 fails when f_fit increases as eps* decreases
+PASS  G1 fails when UL_2s exceeds UL_full/(1-ell)
+PASS  G1 fails when a held-out threshold is not from the calibration seed
+PASS  G1 fails on a non-finite value
+PASS  G1 fails when calibration and evaluation seeds overlap
+PASS  G1 fails when a seed was used by v3.7
+PASS  seed sets: evaluation 250-299, calibration 300-349, disjoint from 50-249
+PASS  G2 passes with no ceiling optimum
+PASS  G2 fails at 3/50 = 6% > 5%
+PASS  G2 passes at 2/50 = 4%
+PASS  G2 ignores a ceiling optimum with no background left
+PASS  registered start method is spawn
+PASS  spawn: a worker that applies nothing holds the reference geometry although the parent applied VELO (geometry is not inherited)
+PASS  spawn: _ensure("V") gives the exact VELO state in the worker
+PASS  spawn: _ensure("R") gives the exact reference state in the worker
+PASS  _ensure overrides whatever geometry the process held
+PASS  _ensure raises GeometryStateError on a state mismatch
+
+96/96 tests passed
